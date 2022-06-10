@@ -1,0 +1,4 @@
+## The problem area that my software is researching is how to make students more convenient when traveling to school. 
+## The existing software that addresses the same problem is Shuttle Tracker from RCOS. The Shuttle Tracker allows the users to click the app when going up to a shuttle. It's like a survey app. The app will track the user's location, and stop tracking the location when the user gets off the shuttle. My project will be different from Shuttle Tracker by setting GPS in the shuttle, the users will be able to see the location of the incoming shuttle so that they don’t have to wait for a shuttle without knowing the location of the shuttle for so long.
+## The potential technology that I would use in my software is GPS, I will put it on every shuttle to track the shuttle's location.
+## The goal of my software is to allow users to see the location of the shuttles, and they don't need to wait so long without knowing the shuttle's current location. 
